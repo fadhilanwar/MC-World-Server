@@ -1,0 +1,7 @@
+# glow.sk
+on join:
+    apply glowing to player for 999999 seconds
+
+every 60 seconds:
+    loop all players:
+        apply glowing to loop-player for 999999 seconds

@@ -1,0 +1,31 @@
+# Abaikan file sistem & sampah
+*.log
+*.jar
+*.exe
+*.bat
+cache/
+logs/
+libraries/
+versions/
+crash-reports/
+debug/
+
+# Abaikan Playit (Karena tiap laptop punya Agent ID beda)
+playit.toml
+.config/
+
+# Abaikan file sementara
+session.lock
+*.tmp
+
+# KITA CUMA MAU SYNC INI:
+# !world/
+# !world_nether/
+# !world_the_end/
+# !server.properties
+# !ops.json
+# !whitelist.json
+# !banned-ips.json
+# !banned-players.json
+# !config/ (untuk mod/plugin)
+# !mods/ (biar mod kalian sama terus)
